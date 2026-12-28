@@ -1,0 +1,65 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Local Databases & Runtime Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+.pids/
+
+# Uploaded & Generated Runtime Files
+uploads/raw/*
+!uploads/raw/.gitkeep
+uploads/annotated/*
+!uploads/annotated/.gitkeep
+reports/generated/*
+!reports/generated/.gitkeep
+
+# Large Datasets & Trained Model Weights
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/train/images/*
+datasets/train/labels/*
+datasets/validation/images/*
+datasets/validation/labels/*
+datasets/test/images/*
+datasets/test/labels/*
+models/weights/*.pt
+models/weights/*.onnx
+runs/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.zip
+
